@@ -1,0 +1,5 @@
+maricuico@Maris-MacBook-Pro mcino-Introduction-to-Git-and-GitHub % git branch -vv
+* bug-fix-revert 540da45 Revert "Updated the year on README.md"
+  bug-fix-typo   fbdc276 [origin/bug-fix-typo] Updated the year on README.md
+  main           b25ee15 [origin/main] Added merge_branches
+maricuico@Maris-MacBook-Pro mcino-Introduction-to-Git-and-GitHub % 
